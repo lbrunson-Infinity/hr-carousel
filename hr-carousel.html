@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meet HR - Judy Sanders</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fff;
+}
+
+.hr-card {
+  width: 100%;
+  max-width: 1120px;
+  aspect-ratio: 1120 / 650;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d6d6d6;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+/* blue side */
+.blue-panel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 62%;
+  height: 100%;
+  background: #4777bd;
+  z-index: 1;
+}
+
+/* Judy image */
+.profile-img {
+  position: absolute;
+  left: 2%;
+  bottom: 0;
+  width: 37%;
+  height: 92%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 2;
+}
+
+/* white angled panel */
+.white-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 66%;
+  height: 100%;
+  background: #fff;
+  clip-path: polygon(38% 0, 100% 0, 100% 100%, 18% 100%);
+  z-index: 3;
+}
+
+/* header */
+.header {
+  position: absolute;
+  top: 6%;
+  right: 4.5%;
+  z-index: 4;
+  text-align: right;
+}
+
+.title {
+  font-size: clamp(8px, 1.1vw, 13px);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.name {
+  font-size: clamp(20px, 3vw, 34px);
+  font-weight: 600;
+  color: #242424;
+}
+
+/* main bio */
+.bio-main {
+  position: absolute;
+  top: 24%;
+  right: 6%;
+  width: 39%;
+  z-index: 4;
+  font-size: clamp(10px, 1.35vw, 15.5px);
+  line-height: 1.5;
+  color: #262626;
+}
+
+.bio-main p {
+  margin: 0 0 5%;
+}
+
+/* italic paragraph expanded left */
+.bio-quote {
+  position: absolute;
+  left: 40%;
+  right: 6%;
+  bottom: 7%;
+  z-index: 4;
+  font-size: clamp(10px, 1.35vw, 15.5px);
+  line-height: 1.5;
+  font-style: italic;
+  color: #262626;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hr-card">
+
+  <div class="blue-panel"></div>
+
+  <img 
+    class="profile-img" 
+    src="https://infinitycommllc.sharepoint.com/sites/HR/SiteAssets/code/JudySanders.JPG" 
+    alt="Judy Sanders"
+  />
+
+  <div class="white-panel"></div>
+
+  <div class="header">
+    <div class="title">Vice President of Human Resources</div>
+    <div class="name">Judy Sanders</div>
+  </div>
+
+  <div class="bio-main">
+    <p>
+      Judy Sanders serves as a dedicated and experienced HR leader with a strong background in administrative leadership and organizational support within the telecommunications industry. She brings a people-first approach to Human Resources, ensuring every team member feels supported, informed, and valued.
+    </p>
+
+    <p>
+      With expertise in employee relations, customer service, and operational coordination, Judy plays a vital role in connecting employees with the resources they need to succeed. Her attention to detail and commitment to service help foster a positive workplace culture where communication, growth, and collaboration thrive.
+    </p>
+  </div>
+
+  <div class="bio-quote">
+    “I’ve had the privilege of being part of Infinity since the very beginning. HR isn’t just my job—it’s truly my passion. I love being that mother hen around the office, helping bring people together and making things cohesive. Outside of work, my family and faith are the foundation of everything I do. I enjoy traveling, beach time, time with my grandkids, church, time with Benji, and my two boxers, Jax and Jerzee.”
+  </div>
+
+</div>
+
+</body>
+</html>
